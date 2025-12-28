@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+
+# Environment files
+.env
+
+# Git repository files
+.git
+.gitignore
+
+# Docker files
+Dockerfile
+.dockerignore
+docker-compose.yaml
+
+# Editor and IDE settings
+.vscode
+.idea
+
+# OS files
+.DS_Store
